@@ -3,6 +3,8 @@
 from mrjob.job import MRJob
 
 
+import utils.transport
+import utils.session
 class SpendingByCategory(MRJob):
 
     def __init__(self, categorizer):
